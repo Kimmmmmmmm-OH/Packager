@@ -1,0 +1,19 @@
+# 构建产物
+build/
+dist/
+__pycache__/
+*.spec
+
+# Python
+*.pyc
+*.pyo
+
+# 便携版 zip
+*便携版.zip
+
+# IDE
+.vscode/
+.idea/
+
+# 测试文件
+test-files/
